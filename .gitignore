@@ -1,0 +1,24 @@
+# 大体积资源（按需取消注释或单独下载）
+# resources/*.rar
+# resources/*.iso
+# resources/*.img
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# 构建与临时
+build/
+dist/
+*.log
+.cache/
